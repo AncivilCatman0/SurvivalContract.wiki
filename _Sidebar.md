@@ -1,5 +1,7 @@
 **生存契约（Survival Contract）Wiki 导航**
 
+- \[\[Home|首页]]
+
 - **上手**
 
   - \[\[快速上手]]
